@@ -1,5 +1,10 @@
 # Cloud Architecture Documentation
 
+## Architecture Overview
+
+This document describes the cloud architecture for a scalable tech community platform deployed on AWS.  
+The system is designed to ensure high availability, security, and efficient scaling during traffic spikes such as community events or content releases.
+
 ## 1. System Overview
 
 This document describes the cloud architecture for a scalable tech community platform hosted on AWS. The platform is designed for high availability, secure access, and predictable scaling under variable traffic (for example, community events, content drops, and announcement spikes).
